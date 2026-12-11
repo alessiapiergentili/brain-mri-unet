@@ -1,0 +1,17 @@
+{
+  "run": "Kaggle (GPU T4 x2), 2026-12-09, 40 epochs, seed 42; split 78/16/16 patients",
+  "test_patients": 16,
+  "volume_dice_mean": 0.6789,
+  "volume_dice_std": 0.2603,
+  "volume_dice_median": 0.768,
+  "volume_iou_mean": 0.5626,
+  "tumour_slice_dice_mean": 0.6404,
+  "tumour_slice_iou_mean": 0.5516,
+  "best_val_volume_dice": 0.7652,
+  "colab_run_same_code": {
+    "volume_dice_mean": 0.7205,
+    "volume_dice_std": 0.2465,
+    "volume_dice_median": 0.7994,
+    "volume_iou_mean": 0.6086
+  }
+}
